@@ -152,6 +152,8 @@ Concrètement, `ggplot2` permet de spécifier de manière explicite et déclarat
 
 À ces éléments s’ajoutent les *échelles* (par exemple, `scale_x_log10()`, `scale_color_manual()`), qui traduisent les valeurs des données en valeurs perceptibles, et les *systèmes de coordonnées* (`coord_cartesian()`, `coord_polar()`), qui définissent la projection de l’espace graphique. Les *facettes* (`facet_wrap()`, `facet_grid()`) permettent de subdiviser le graphique en multiples panneaux pour comparer des sous-groupes. Enfin, la fonction `theme()` ajuste l’apparence générale du graphique (grilles, polices, arrière-plans), tandis que `labs()` ajoute des titres et des étiquettes.
 
+Le choix des couleurs mérite une attention particulière : jusqu’à un homme sur douze, selon les populations, présente une forme de daltonisme qui rend difficile la distinction entre le rouge et le vert. Les échelles *viridis*, intégrées à `ggplot2`, sont conçues pour rester lisibles dans ce cas comme en noir et blanc : il suffit d’ajouter `scale_color_viridis_d()` à un graphique dont la couleur représente une variable catégorielle, ou `scale_color_viridis_c()` pour une variable continue.
+
 ```{r, out.width="80%"}
 #| label: fig-grammar_graphic
 #| echo: false
