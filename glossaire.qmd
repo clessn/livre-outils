@@ -170,7 +170,7 @@ Ce glossaire regroupe les principaux termes techniques et conceptuels utilisés 
 
 **Revue systématique**
 
-:   Synthèse exhaustive et rigoureuse de la littérature scientifique sur une question précise, suivant un protocole préétabli et documenté (ex. : PRISMA). [→ @sec-chap5]
+:   Synthèse exhaustive et rigoureuse de la littérature scientifique sur une question précise, suivant un protocole préétabli et documenté, et rapportée selon des standards comme PRISMA. [→ @sec-chap5]
 
 **rvest**
 
