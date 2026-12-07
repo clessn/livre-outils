@@ -278,6 +278,8 @@ Il est important de noter que toute modification effectuée dans *Zotero* (ajout
 
 Lors de la rédaction d'articles scientifiques, *Zotero* peut être intégré directement dans des éditeurs de texte compatibles avec \LaTeX{} ou Markdown. L'insertion de références se fait simplement en utilisant la commande `@` dans l'éditeur de texte, permettant de sélectionner rapidement la référence souhaitée à partir de la bibliothèque *Zotero*.
 
+Pour l’utilisation dans les logiciels propriétaires comme *Microsoft Word* ou *Google Docs*, il suffit d’installer l'extension *Zotero* pour *Word*; l’installation de *Zotero Connector* devrait automatiquement fournir l’intégration avec *Google Docs*. Dans les deux logiciels, un onglet « *Zotero* » devrait s’afficher pour permettre d’ajouter et de modifier ses références et sa bibliographie directement dans l’éditeur de texte. À noter cependant que l'application *Zotero* doit avoir été téléchargée au préalable pour que ces extensions fonctionnent.
+
 ## En terminant
 
 Ce chapitre a défendu l'idée que la revue de littérature est une démarche scientifique à part entière. Ce qui la distingue d'une simple recension, c'est qu'un autre chercheur pourrait refaire le chemin à partir de ce qui a été écrit.
