@@ -109,7 +109,7 @@ En ce sens, une utilisation optimale de l'IA aiderait dans la gestion du temps s
 
 ### Clés d'apprentissage
 
-La sous-section précédente ne doit pas être comprise comme décourageant l'utilisation de l'IA. Au contraire, cet outil offre de puissantes solutions, et ne pas l'intégrer dans son environnement de travail serait une erreur. Mais cette intégration demande d'être réfléchie, pour ne pas nuire à son propre développement. Trois questions aident à s'y retrouver.
+La sous-section précédente ne cherche pas à décourager l’utilisation de l’IA. Au contraire, l’intégration de cet outil dans son environnement de travail offre de puissantes solutions.  Mais cette intégration demande d'être réfléchie, pour ne pas nuire à son propre développement. Trois questions aident à s'y retrouver.
 
 **Suis-je capable de faire cette tâche par moi-même&nbsp;?** Si la réponse est non, l'IA ne devrait pas être la première ressource vers laquelle on se tourne. On devrait plutôt se saisir de cette occasion pour approfondir sa connaissance et ses capacités. L'IA est plus utile lorsque nous sommes déjà capables d'accomplir une tâche et que nous souhaitons en améliorer une partie.
 
