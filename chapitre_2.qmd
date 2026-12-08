@@ -132,6 +132,31 @@ Comme mentionné précédemment, $\textsf{R}$ est l'un des langages les plus pop
 
 Deux téléchargements suffisent pour commencer. D'abord $\textsf{R}$ lui-même, sur le site du CRAN (<https://cran.r-project.org>), en choisissant son système d'exploitation. Ensuite `Positron`, sur le site de *Posit* (<https://positron.posit.co/download.html>). `Positron` reconnaît l'installation de $\textsf{R}$ au premier démarrage.
 
+:::: {.callout-note title="Un environnement installé n’est pas forcément fonctionnel"}
+
+Un problème d’installation peut conduire à des semaines de confusion et bloquer la progression.
+
+Lors de l’installation de son environnement de travail, il faut s’assurer d’utiliser des versions compatibles des logiciels recommandés. Si `Positron` ne reconnaît pas `R` au premier lancement, il peut s’agir d’un problème de compatibilité, mais aussi d’une installation de `R` absente ou non détectée. Voici quelques vérifications pour détecter le problème et trouver rapidement de l’aide :
+
+- Télécharger les fichiers d’installation à partir des sites officiels indiqués dans le manuel.
+- Vérifier quelle version de `R` est requise par la version de `Positron` utilisée.
+- Exécuter `1 + 1` dans la console `R` de `Positron` et vérifier que le résultat affiché est `[1] 2`.
+- Si le problème persiste, partager le message d’erreur exact et demander de l’aide sur [Posit Community](https://forum.posit.co/), en précisant le système d’exploitation et les versions de `R` et de `Positron`.
+
+Un problème courant et sa solution :
+
+::: {tbl-colwidths="[34,21,45]"}
+| Symptôme | À éviter | À faire |
+|---|---|---|
+| « No usable R installations », lorsque la version de `R` installée est trop ancienne | Réinstaller la même ancienne version | Télécharger et installer la dernière version stable de `R` depuis le [site officiel](https://cran.r-project.org/), puis redémarrer `Positron` |
+:::
+
+Si `Positron` utilise encore l’ancienne version, sélectionner la nouvelle version depuis le sélecteur d’interpréteur, situé en haut à droite de la fenêtre, en choisissant « New Console Session… ».
+
+![Sélecteur d’interpréteur dans Positron : la session R active et l’option “New Console Session…”.](images/chapitre_2_selecteur_interpreteur.png){fig-align="center" width="100%"}
+
+::::
+
 ### Qu'est-ce que Positron ?
 
 `Positron` est un environnement de développement intégré créé par *Posit*, l'entreprise derrière `RStudio`, `Quarto` et le `tidyverse`. Il est gratuit, fonctionne sur *Windows*, *macOS* et *Linux*, et prend en charge $\textsf{R}$ et `Python` sur un pied d'égalité. Il est construit sur `Code OSS`, la base libre de `Visual Studio Code`, ce qui lui donne un éditeur moderne et l'accès à des milliers d'extensions. *Posit* y a ajouté ce qui manque à un éditeur généraliste pour faire de l'analyse de données. Une console $\textsf{R}$ intégrée, un volet qui montre les objets en mémoire, un explorateur de données pour feuilleter une base comme une feuille de calcul, un volet pour les graphiques et un autre pour l'aide.
