@@ -182,7 +182,9 @@ print(p2)
 p3 <- p2 + geom_smooth(method = "lm")
 print(p3)
 ```
+Au-delà de la représentation d'une tendance, la visualisation graphique constitue également un moyen de communiquer l'incertitude statistique associée aux résultats d'une recherche. Dans l'exemple précédent, la fonction `geom_smooth()` affiche par défaut une bande ombragée correspondant à un intervalle de confiance à 95 % autour de la tendance estimée. Cette bande renseigne le lecteur sur la précision de l'estimation de la relation entre les variables, sous les hypothèses du modèle statistique utilisé. Il importe toutefois de distinguer l'intervalle de confiance, qui traduit l'incertitude entourant l'estimation de la réponse moyenne, de l'intervalle de prédiction, qui tient également compte de la variabilité des observations individuelles. Dans `ggplot2`, le paramètre `level` permet de modifier le niveau de confiance, tandis que le paramètre `se = FALSE` permet de désactiver l'affichage de cette bande.
 
+Plus largement, la représentation de l'incertitude statistique, notamment à travers des bandes de confiance ou des barres d'erreur dont la signification est clairement précisée, contribue à l'intégrité de la communication scientifique. La présentation d'une estimation ponctuelle sans indication de son incertitude peut donner une impression de précision excessive et conduire le lecteur à surestimer la portée des résultats. Il est donc recommandé, lorsque la nature des données et de l'analyse le justifie, d'intégrer cette dimension à la conception des visualisations graphiques.
 ```{r}
 # Ajout de labels
 p4 <- p3 + labs(title = "Consommation vs Poids", 
