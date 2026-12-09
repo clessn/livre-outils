@@ -297,6 +297,8 @@ Une bonne organisation facilite la gestion à long terme. On crée une structure
 mkdir redaction
 mkdir code
 mkdir data
+mkdir data/brutes
+mkdir data/traitees
 mkdir resultats
 mkdir documentation
 touch README.md
@@ -312,11 +314,15 @@ mon_projet/
 ├── redaction/          # Chapitres du mémoire
 ├── code/               # Scripts d'analyse (R)
 ├── data/               # Données NON SENSIBLES uniquement
+│   ├── brutes/         # Données originales non modifiées
+│   └── traitees/       # Données nettoyées et transformées
 ├── resultats/          # Graphiques et tableaux générés
 └── documentation/      # Notes méthodologiques
 ```
 
 **Important** : Le dossier `data/` ne devrait contenir que des données *non sensibles*. Les données sensibles restent dans *Nextcloud* ou *OneDrive* institutionnel.
+
+Dans une perspective de transparence et de reproductibilité, il est également recommandé de distinguer les données brutes des données transformées. Les données brutes correspondent aux données telles qu'elles ont été initialement collectées ou obtenues, tandis que les données transformées résultent d'opérations de nettoyage, de recodage, de filtrage ou d'agrégation. La conservation d'une version intacte des données brutes permet de revenir à la source en cas d'erreur ou de modification des choix méthodologiques. Il est donc préférable de subdiviser le dossier `data/` en deux sous-dossiers distincts, `brutes/` et `traitees/`, et d'effectuer les transformations à l'aide de scripts conservés dans le dossier `code/`. Cette organisation facilite la traçabilité des opérations effectuées et permet de reproduire l'ensemble du processus de traitement des données, de leur collecte jusqu'à leur analyse. Les mêmes principes de séparation s'appliquent aux données sensibles, qui doivent toutefois demeurer dans un environnement d'entreposage sécurisé et approuvé par l'institution.
 
 **Étape 3** : Le fichier .gitignore
 
