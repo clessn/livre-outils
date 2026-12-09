@@ -30,6 +30,8 @@ Malgré les talents particuliers et les préférences, dès l'entrée aux cycles
 
 L'exercice de cette septième fonction est le secret bien gardé des grands talents de notre société. Elle permet d'émerger et de se faire remarquer à l'intérieur d'un immense bassin de personnes qualifiées, voire surdouées, car peu y accordent le temps et l'énergie nécessaires. Pour développer une expertise en gestion de projet dans le milieu académique, ce chapitre présente la méthode Agile et ses outils, en offrant des exemples concrets d'utilisation. Il faut noter cependant que, bien que nous présentions des formes possibles d'utilisation, il existera toujours autant de bonnes façons de travailler qu'il existe d'individus uniques, de contextes ou d'équipes. Ces exemples sont donc offerts uniquement à des fins d'inspiration. Au bout du compte, la réflexion sur la gestion de projet appartient à chacun. L'important est de prendre le temps nécessaire pour mener cette réflexion.
 
+Cette réflexion n'exige toutefois pas un investissement démesuré. Avec l'arrivée de l'intelligence artificielle et des nombreux modèles disponibles en ligne, il est aujourd'hui possible de mettre en place un flux de travaux fonctionnel en beaucoup moins de temps qu'auparavant. Plutôt que de partir d'une page blanche, le chercheur peut s'inspirer de structures déjà éprouvées, puis les adapter à ses besoins. Le temps investi dans la réflexion sert alors moins à construire l'outil qu'à choisir et à ajuster ce qui convient à sa manière de travailler.
+
 ## Point d'observation : retour sur l'origine de la recherche de productivité
 
 ### Des méthodes traditionnelles à la gestion scientifique
