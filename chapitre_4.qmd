@@ -327,6 +327,8 @@ On crée un fichier `.gitignore` à la racine du projet pour indiquer à `Git` q
 data/entrevues/              # Données sensibles
 data/sondages_bruts/         # Données avec infos personnelles
 
+Il faut toutefois préciser que le fichier .gitignore ne s'applique pas de façon rétroactive aux fichiers déjà suivis par Git. Donc, l'ajout d'un fichier au .gitignore ne suffit pas à interrompre son suivi ni à le supprimer complètement de l'historique du dépôt. Pour éviter ceci, il est donc recommandé de configurer le .gitignore avant les premiers commits, notamment lorsque le projet contient des données sensibles ou confidentielles (Git, s.d.)
+
 # Fichiers système et temporaires
 .DS_Store
 .Rhistory
