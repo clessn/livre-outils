@@ -104,6 +104,12 @@ Une carte graphique dédiée, aussi appelée GPU, devient surtout utile pour des
 Pour la majorité des usages universitaires, le GPU intégré à l'ordinateur est suffisant.
 Autrement dit, la plupart des étudiants n'ont pas besoin d'un ordinateur spécialisé pour l'IA : pour utiliser des agents conversationnels ou d'autres outils d'IA en ligne, une bonne connexion internet et un ordinateur équilibré sont généralement bien plus importants qu'une carte graphique haut de gamme.
 
+Ceci étant dit, faire de l'inférence directement sur son ordinateur, c'est-à-dire utiliser un modèle de langage déjà entraîné pour produire des réponses, est un cas à part.
+Il faut alors charger le modèle entier en mémoire, et c'est elle, plus que la puissance de calcul, qui limite la taille du modèle utilisable.
+Sur un ordinateur doté d'une carte graphique dédiée, c'est surtout la mémoire de cette carte qui compte, alors que les processeurs *Apple Silicon* partagent la même mémoire vive entre le processeur et le GPU intégré.
+À titre de repère, il faut compter environ 8 Go de mémoire pour un modèle de 7 milliards de paramètres, 16 Go pour 13 milliards et 32 Go pour 33 milliards.
+Ces petits modèles ne rivalisent pas avec ceux des grandes entreprises d'IA, mais ils peuvent suffire pour des tâches d'analyse simples, comme classer des textes.
+
 ## Acheter un ordinateur
 
 Il est judicieux de bien choisir son ordinateur.
