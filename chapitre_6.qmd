@@ -233,6 +233,7 @@ tbl_resume_chap_6_collecte |>
     table.width = pct(95)
   )
 ```
+Il faut toutefois distinguer la reproductibilité de la procédure d'extraction de celle des données récoltées. En effet, même lorsque le code utilisé pour l'extraction est accessible et reproductible, le contenu et la structure des sites web peuvent évoluer au fil du temps (Soldner, 2024, p. 6). L'exécution d'un même script à deux moments différents ne garantit donc pas l'obtention de données identiques. Pour donc maximiser et favoriser la transparence et la reproductibilité de la recherche, il serait également recommandé de documenter les dates d'extraction et les adresses URL consultées, ainsi qu’idéalement conserver une copie des données brutes lorsque les contraintes légales et éthiques le permettent (American Political Science Review, s. d.).
 
 ## Manuel d'instruction : utiliser *rvest* pour extraire des données web
 
