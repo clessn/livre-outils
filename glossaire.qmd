@@ -92,6 +92,10 @@ Ce glossaire regroupe les principaux termes techniques et conceptuels utilisés 
 
 :   Logiciel regroupant un éditeur de code, un débogueur et d'autres outils facilitant la programmation. Positron, RStudio et VS Code en sont des exemples courants. [→ @sec-chap2]
 
+**Inférence**
+
+:   Le terme a deux sens dans cet ouvrage. En méthodologie, l'inférence consiste à utiliser les faits observés pour apprendre sur des faits qui ne le sont pas, dans le but de généraliser au-delà des observations. En intelligence artificielle, elle désigne l'utilisation d'un modèle déjà entraîné pour produire un résultat à partir de nouvelles données, comme la réponse d'un LLM à une requête. [→ @sec-chap1, @sec-chap9]
+
 **Intelligence artificielle générative**
 
 :   Catégorie de systèmes d'IA capables de produire du contenu nouveau (texte, image, code) à partir d'une requête, en s'appuyant sur des modèles de langage de grande taille. [→ @sec-chap9]
