@@ -262,6 +262,8 @@ La configuration initiale est essentielle pour exploiter pleinement *Zotero* dan
 
 -   *Zotero Connector* : Cet outil capture les références directement depuis le navigateur, en les classant automatiquement dans les collections de la bibliothèque *Zotero*. Cela permet une gestion instantanée des articles scientifiques et autres ressources en ligne.
 
+Il est toutefois recommandé de vérifier de façon systématique l'exactitude des métadonnées importées de façon automatique dans Zotero. En effet, même lorsque l'importation d'une référence est réussie, certaines informations bibliographiques peuvent être erronées/incomplètes. Une vérification du nom des auteurs, de l'année de publication, du titre et de la pagination manuelle à partir du document original permet ainsi de limiter la propagation d'erreurs dans les citations et la bibliographie du travail de recherche (Zotero, 2026)
+
 ### Gestion des clés de citation et export `.bib`
 
 *Zotero* gère nativement les clés de citation, ce qui permet de citer des références directement dans un document \LaTeX{} ou Quarto sans extension *Zotero* tierce. Les clés sont générées automatiquement à partir des métadonnées de chaque référence et peuvent être consultées et modifiées directement dans l'interface de *Zotero*.
