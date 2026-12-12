@@ -221,7 +221,7 @@ library(plotly)
 # Création d'un graphique ggplot
 p <- ggplot(mtcars, aes(x = hp, y = mpg)) +
   geom_point() +
-  labs(title = "Effet de hp sur mpg")
+  labs(title = "Relation entre hp et mpg")
 
 # Transformation en graphique interactif
 ggplotly(p)
@@ -238,10 +238,12 @@ fig <- plot_ly(
   type = 'scatter',
   mode = 'markers'
   ) %>%
-  layout(title = "Effet de hp sur mpg")
+  layout(title = "Relation entre hp et mpg")
 
 fig
 ```
+
+Dans les deux exemples précédents, il convient de distinguer une relation statistique d'un lien de causalité. Le nuage de points permet d'observer une relation entre la puissance du moteur (hp) et le nombre de milles parcourus par gallon de carburant (mpg), mais il ne permet pas d'affirmer que la puissance du moteur est à elle seule responsable des différences observées. D'autres variables, comme le poids du véhicule, peuvent également intervenir. Cette distinction me paraît particulièrement importante, car le titre d'un graphique peut orienter l'interprétation du lecteur. Il est donc préférable de parler de relation ou d'association plutôt que d'effet lorsque la méthode d'analyse ne permet pas d'établir un lien de causalité.
 
 Nous recommandons de consulter la documentation officielle du package `plotly` (et de la fonction `ggplotly()`) pour découvrir toutes les options et fonctionnalités disponibles, afin d'enrichir les graphiques interactifs.
 
