@@ -36,6 +36,8 @@ Bien que *Qualtrics* soit l'outil de sondage le plus utilisé, il convient toute
 
 *Google Forms* est entièrement gratuit et s'intègre à l'écosystème *Google*, offrant une synchronisation en temps réel avec *Google Sheets*. Très accessible pour des collectes simples et rapides, il présente toutefois des limitations importantes pour la recherche : logique conditionnelle basique, absence de randomisation par blocs, et impossibilité d'exporter directement vers des logiciels statistiques comme SPSS ou $\textsf{R}$.
 
+*Lime Survey* est une alternative sous license publique générale, avec code source ouvert, diponible gratuitement sur GitHub. Le logiciel est installé localement et permet donc une confidentialité totale des données. L'outil dispose aussi d'une version en ligne. Cette version cloud gratuite est limitée a 1000 réponses par mois et 250 MB de stockage des téléchargements. Des plans payants existent aussi. Sa prise en main est assez intuitive et le logiciel dispose de diverses fonctionalités. Les résultats sont exporables dans uen grande variété de formats.
+
 ```{r}
 #| tbl-cap: Résumé des principaux outils de collecte de données de sondage
 #| echo: false
@@ -85,6 +87,14 @@ tbl_resume_chap_6_sondage <- tibble(
     "Demande un peu d'ajustement",
     "Faible",
     "Peu flexible"
+  ),
+  LimeSurvey = c(
+    "Gratuit (version cloud limitée)",
+    "Grande",
+    "Populaire",
+    "Facilement compatible",
+    "Élevée",
+    "Flexible"
   )
 )
 
@@ -96,15 +106,17 @@ tbl_resume_chap_6_sondage |>
     Qualtrics = "Qualtrics",
     REDCap = "REDCap",
     SurveyMonkey = "SurveyMonkey",
-    `Google Forms` = "Google Forms"
+    `Google Forms` = "Google Forms",
+    LimeSurvey = "Lime Survey"
   ) |>
   cols_align("left", columns = everything()) |>
   cols_width(
-    Critères ~ pct(30),
-    Qualtrics ~ pct(17),
-    REDCap ~ pct(18),
-    SurveyMonkey ~ pct(18),
-    `Google Forms` ~ pct(17)
+    Critères ~ pct(25),
+    Qualtrics ~ pct(15),
+    REDCap ~ pct(15),
+    SurveyMonkey ~ pct(15),
+    `Google Forms` ~ pct(15),
+    LimeSurvey ~ pct(15)
   ) |>
   tab_style(
     style = list(cell_text(weight = "bold")),
