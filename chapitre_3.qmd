@@ -159,6 +159,7 @@ Un outil numérique comme *Notion* peut ensuite être utilisé pour créer et re
 2.  **À faire** : c'est le *backlog* du sprint. Toutes les stories qui sont à réaliser à l'intérieur du sprint en cours s'y trouvent, avec une date d'échéance et une assignation ;
 3.  **En cours** : Quand une story du sprint est engagée, le membre de l'équipe à qui elle est assignée doit la déplacer dans cette colonne, pour signaler son avancement ;
 4.  **Terminé** : Toutes les stories du sprint en cours qui sont accomplies y apparaissent.
+Dans les milieux universitaires, ajouter une colonne entre À faire et En cours pourrait être pertinent. En effet, une colonne En attente pourrait illustrer l'attente d'un rédacteur sur certains facteurs externes, suceptibles d'affecter sa complétion d'une tâche. De la réponse d'un directeur de recherche aux commentaires d'un collègue, plusieurs aspects d'un travail peuvent être ralentis par l'agenda de collaborateurs qui n'ont pas nécessairement en tête les mêmes échéances.
 
 ```{r}
 #| label: fig-kanban
