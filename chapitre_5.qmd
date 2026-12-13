@@ -35,7 +35,16 @@ Ce chapitre ne couvre pas l’ensemble de ce *pipeline*. Les outils de découver
 
 Les méthodes plus formelles se distinguent de la revue narrative par le protocole qu'elles imposent. La revue de portée, ou *scoping review*, représente une approche systématique et structurée de revue de la littérature. Elle est principalement utilisée afin d'explorer des questions de recherche étendues ou complexes. Son objectif fondamental est de cartographier l'état actuel des connaissances sur un sujet donné, en identifiant les concepts clés, les principaux domaines de recherche ainsi que les lacunes existantes dans un domaine d'étude spécifique [@munn_etal18]. Cette méthode se distingue par son champ d'application large et son objectif exploratoire, permettant ainsi une compréhension holistique des thématiques étudiées.
 
-La revue de portée, comme toute synthèse systématique, suit un protocole structuré en six étapes [@munn_etal18] : (1) planifier le projet et définir la question de recherche ; (2) repérer les études pertinentes dans les bases de données ; (3) sélectionner les références selon des critères d'inclusion et d'exclusion explicites ; (4) extraire les données pertinentes de chaque étude retenue ; (5) analyser et synthétiser les données ; (6) finaliser et diffuser les résultats. La revue systématique suit le même protocole, mais va plus loin en évaluant rigoureusement la qualité méthodologique de chaque étude retenue. C'est la transparence de ce protocole (appliqué de manière identique quelle que soit l'équipe qui le réalise) qui fait de ces méthodes des contributions scientifiques publiables à part entière.
+La revue de portée, comme toute synthèse systématique, suit un protocole structuré en six étapes [@munn_etal18] :
+
+1. planifier le projet et définir la question de recherche ;
+2. repérer les études pertinentes dans les bases de données ;
+3. sélectionner les références selon des critères d'inclusion et d'exclusion explicites ;
+4. extraire les données pertinentes de chaque étude retenue ;
+5. analyser et synthétiser les données ;
+6. finaliser et diffuser les résultats.
+
+La revue systématique suit le même protocole, mais va plus loin en évaluant rigoureusement la qualité méthodologique de chaque étude retenue. C'est la transparence de ce protocole (appliqué de manière identique quelle que soit l'équipe qui le réalise) qui fait de ces méthodes des contributions scientifiques publiables à part entière.
 
 Ce protocole gagne à être enregistré avant le début du tri, dans un registre comme *PROSPERO* pour les revues en santé ou sur l'*Open Science Framework* présenté au @sec-chap4. L'enregistrement date les intentions et rend visible tout écart ultérieur, exactement comme la préinscription d'une étude empirique.
 
