@@ -29,7 +29,52 @@ Bien que ce chapitre aborde à la fois les outils de synthèse de la connaissanc
 
 Avant d'entrer dans les outils, il convient de glisser quelques mots sur les méthodes pour lesquelles ces outils sont utiles. Dans le cadre de l'élaboration d'une recherche scientifique, la phase de synthèse de la connaissance constitue une étape fondamentale permettant de circonscrire le champ d'étude, d'identifier les travaux antérieurs pertinents et de déceler les lacunes dans les connaissances existantes (@fig-cycle-recherche). Parmi ces approches, la revue narrative est de loin la plus répandue. Le chercheur y rassemble les travaux qu'il juge pertinents et en propose une lecture d'ensemble, sans règle explicite sur la façon dont il les a trouvés ni sur ceux qu'il a écartés. C'est la forme qu'on rencontre dans l'introduction d'un mémoire ou d'un article, et elle convient très bien pour situer un travail dans son champ. Sa limite est qu'elle ne se reproduit pas, puisque personne ne peut refaire la même sélection à partir de ce qui est écrit. Les outils fondés sur l'intelligence artificielle sont d'ailleurs utiles dans ce contexte, car ils élargissent la portée de la lecture en proposant des références liées aux travaux déjà identifiés.
 
-La réalisation d’une revue de littérature rigoureuse suit un *pipeline* structuré qui comprend plusieurs étapes distinctes, chacune soutenue par des outils spécifiques. On peut schématiquement distinguer : la définition de la question de recherche, la recherche et découverte des sources, l’organisation des références, l’analyse et la synthèse des contenus, et la rédaction. À chaque étape correspondent des outils adaptés : des assistants comme *Elicit*, *Consensus* ou *Connected Papers* pour la découverte ; *Zotero* pour l’organisation ; *NotebookLM* ou *Scholarcy* pour la compréhension rapide des contenus ; et des outils comme *Covidence* pour structurer et documenter la sélection des études dans le cadre d’une méthode systématique.
+La réalisation d’une revue de littérature rigoureuse suit un *pipeline* structuré qui comprend plusieurs étapes distinctes, chacune soutenue par des outils spécifiques. On peut schématiquement distinguer : la définition de la question de recherche, la recherche et découverte des sources, l’organisation des références, l’analyse et la synthèse des contenus, et la rédaction. Le @tbl-pipeline-revue associe des outils adaptés à plusieurs de ces étapes.
+```{r}
+#| label: tbl-pipeline-revue
+#| tbl-cap: Outils associés aux étapes d'une revue de littérature
+#| echo: false
+#| message: false
+#| warning: false
+
+library(tidyverse)
+library(gt)
+
+tbl_pipeline_revue <- tibble(
+  Outils = c(
+    "*Elicit*, *Consensus*, *Connected Papers*",
+    "*Zotero*",
+    "*NotebookLM*, *Scholarcy*",
+    "*Covidence*"
+  ),
+  Étape = c(
+    "Découverte des sources",
+    "Organisation des références",
+    "Compréhension rapide des contenus",
+    "Structuration et documentation de la sélection des études dans le cadre d'une méthode systématique"
+  )
+)
+
+tbl_pipeline_revue |>
+  gt() |>
+  fmt_markdown(columns = Outils) |>
+  cols_align("left", columns = everything()) |>
+  cols_width(
+    Outils ~ pct(40),
+    Étape ~ pct(60)
+  ) |>
+  tab_style(
+    style = list(cell_text(weight = "bold")),
+    locations = cells_column_labels(everything())
+  ) |>
+  opt_table_lines() |>
+  tab_options(
+    table.font.size = px(12),
+    data_row.padding = px(11),
+    column_labels.background.color = "white",
+    table.width = pct(95)
+  )
+```
 
 Ce chapitre ne couvre pas l’ensemble de ce *pipeline*. Les outils de découverte assistée par intelligence artificielle sont utiles, mais leur évolution rapide les rend difficiles à présenter de manière pérenne. Nous avons choisi de concentrer le propos sur ce qui reste vrai d’une année à l’autre, la méthode et la gestion des sources, parce que c’est de là que vient la valeur scientifique d’une synthèse.
 
