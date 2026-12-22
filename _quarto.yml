@@ -4,7 +4,7 @@ output-dir: _book
 book:
   title: "Outils de recherche en sciences sociales numériques"
   subtitle: "De l'idéation à la publication scientifique"
-  site-url: https://clessn.github.io/livre-outils/
+  site-url: https://www.clessn.com/livre-outils/
   repo-url: https://github.com/clessn/livre-outils
   repo-actions: [edit, issue]
   image: images/couverture.png
@@ -85,6 +85,14 @@ format:
     toc: true
     toc-title: "Sur cette page"
     include-in-header:
+      - text: |
+          <!-- Le livre se lit sur clessn.com : une page ouverte à l'ancienne adresse
+               (clessn.github.io/livre-outils) renvoie vers la même page là-bas. -->
+          <script>
+          if (location.hostname === "clessn.github.io") {
+            location.replace("https://www.clessn.com" + location.pathname + location.search + location.hash);
+          }
+          </script>
       - text: |
           <!-- Le numéro de version, sous la date de mise à jour du bloc de titre -->
           <style>

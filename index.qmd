@@ -18,7 +18,7 @@ Vous avez repéré une erreur, ou vous voulez proposer un ajout ? Le lien « Mod
 <details class="comment-citer">
 <summary>Comment citer ce livre</summary>
 
-Bibeau-Gagnon, A., Cloutier, A. et Dufresne, Y. (dir.). (2026). *Outils de recherche en sciences sociales numériques : de l'idéation à la publication scientifique* (version {{< var version >}}). CLESSN, Université Laval. <https://clessn.github.io/livre-outils/>
+Bibeau-Gagnon, A., Cloutier, A. et Dufresne, Y. (dir.). (2026). *Outils de recherche en sciences sociales numériques : de l'idéation à la publication scientifique* (version {{< var version >}}). CLESSN, Université Laval. <https://www.clessn.com/livre-outils/>
 
 La version 1.0 correspondra à l'édition imprimée. Chaque révision en ligne porte ensuite un nouveau numéro (1.1, 1.2, etc.), à indiquer dans la référence.
 
