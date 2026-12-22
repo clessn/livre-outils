@@ -1,7 +1,7 @@
 # Outils de recherche en sciences sociales numériques
 ## De l'idéation à la publication scientifique
 
-**Lire le livre en ligne : <https://clessn.github.io/livre-outils/>** · [Télécharger le PDF](https://github.com/clessn/livre-outils/releases/latest/download/livre-outils.pdf) · [Journal des versions](https://github.com/clessn/livre-outils/releases)
+**Lire le livre en ligne : <https://www.clessn.com/livre-outils/>** · [Télécharger le PDF](https://github.com/clessn/livre-outils/releases/latest/download/livre-outils.pdf) · [Journal des versions](https://github.com/clessn/livre-outils/releases)
 
 Manuscrit d'un livre académique dirigé par **Alexis Bibeau-Gagnon**,
 **Adrien Cloutier** et **Yannick Dufresne** (Université Laval / CLESSN).
@@ -318,7 +318,8 @@ Pour publier une version, les responsables du livre :
 
 1. changent le numéro et la mention dans `_variables.yml`, le seul endroit où ils s'écrivent ;
 2. compilent le PDF (`quarto render index.qmd --to pdf`) et créent une *release* GitHub portant ce numéro, avec `_book/livre-outils.pdf` en pièce jointe ;
-3. compilent la version web (`quarto render --to html`) et la poussent sur la branche `gh-pages`, que GitHub sert à l'adresse du site.
+3. compilent la version web (`quarto render --to html`) et la poussent sur la branche `gh-pages` ;
+4. relancent la publication du site de la CLESSN (`gh workflow run cd.yml -R clessn/site-web --ref master`), qui copie la branche `gh-pages` à l'adresse du livre, <https://www.clessn.com/livre-outils/>. L'ancienne adresse, clessn.github.io/livre-outils, renvoie vers la même page sur clessn.com.
 
 ---
 
